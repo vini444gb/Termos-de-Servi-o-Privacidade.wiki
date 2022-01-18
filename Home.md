@@ -11,7 +11,7 @@ These Terms of Service (“Terms”), which include and hereby incorporate the P
 
 The Company reserves the right, in its sole discretion, to modify or revise these Terms at any time, and you agree to be bound by such modifications or revisions. Any such change or modification will be effective seven (7) days following posting on the Service, and your continued use of the Service after the effective date will constitute your acceptance of, and agreement to, such changes or modifications. If you object to any change or modification, your sole recourse shall be to cease using the Service.
 
-PerfectDreams has developed multiple applications (such as: PerfectDreams Network, Loritta, and others) for use with other aplications (such as: Minecraft, Discord online and mobile chat platform ("Discord")). This document applies to Loritta (“LorittaBot”, “bot”, “our bot”).
+PerfectDreams has developed multiple applications (such as: PerfectDreams Network, Loritta, and others) for use with other aplications (such as: Minecraft, Discord online and mobile chat platform ("Discord")). This document applies to Nezuko (“NezukoBot”, “bot”, “our bot”).
 
 By using our bots, you agree to be bound by this Agreement. You are expected to have read and understood this Agreement. PerfectDreams is not responsible for any damage done to servers by our bot so long as no developers are at fault.
 
