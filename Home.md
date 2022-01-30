@@ -46,7 +46,7 @@ The Service may include an opportunity to obtain virtual currency ("Virtual Curr
 On the occasion of a chargeback, the Company reserves the right to issue you a warning regarding the violation or immediately terminate or suspend any or all Accounts you have created using the Service and reserves the right to also terminate or suspend other accounts in other services.
 
 Data Controller
-All data can only be accessed by Leonardo (MrPowerGamerBR#4185 — https://mrpowergamerbr.com), which agreed to not share/sell/distribute any of the stored data with third parties.
+All data can only be accessed by Vinicius
 
 Types of data collected
 1.1a User Data. User Data includes but is not limited to User IDs, User IPs, User emails, profile pictures, user names, and user tags (“discriminator”). PerfectDreams uses Customer Data is a means to customize the Licensee's experience and help the Licensee in any way possible. Usage may include but is not limited to debugging information for commands such as "suggest" or "support" information to identify a user, use within message embeds, logging about the user and command usage.
@@ -56,9 +56,9 @@ Types of data collected
 1.2 Usage and Storage of User Data and Guild Data. PerfectDreams reserves the right to use and store Customer Data and Guild Data in any way necessary for the functionality of our bots. PerfectDreams will not use Customer Data or Guild Data for any malicious purposes, but will only use them when they are required for specific commands or features of our bots. Customer Data and Guild will only be stored in specific situations in which they are needed for a feature to persist. This includes but is not limited to user currency, event logging, blacklisting, and access to specific perks.
 
 Bot Usage
-2.1 Bot & Guilds. PerfectDreams reserve the right to remove Loritta from any guild at any time. We may remove Loritta from a server for any reason, such as: (a) Guild is abusing of the bot, causing issues with it. (b) Guild is slandering Loritta's, PerfectDreams's, MrPowerGamerBR's or any of the project contributors' reputation. (c) We do not want our services to be associated with the server.
+2.1 Bot & Guilds. PerfectDreams reserve the right to remove Nezuko from any guild at any time. We may remove Nezuko from a server for any reason, such as: (a) Guild is abusing of the bot, causing issues with it. (b) Guild is slandering Loritta's, PerfectDreams's, MrPowerGamerBR's or any of the project contributors' reputation. (c) We do not want our services to be associated with the server.
 
-2.2 Official Server Bans. If you are banned from any PerfectDreams, Loritta and/or MrPowerGamerBR related guild for any reason, we may apply a ban and be blacklisted on any of our other servers and services.
+2.2 Official Server Bans. If you are banned from any PerfectDreams, Nezuko and/or Vinicius related guild for any reason, we may apply a ban and be blacklisted on any of our other servers and services.
 
 2.3 Spam and Bot Abuse. If you spam commands or abuse any of our services in any way, you will be blacklisted and banned from any of our services. We will also add you to both Discord banlists and warn other bot developers about you and, if it was a serious violation (such as: raiding, harrasment and other violations), you may be banned from every server Loritta is in.
 
